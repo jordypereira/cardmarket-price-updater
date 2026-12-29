@@ -25,6 +25,7 @@
     "package:chrome": "npm run build && mkdir -p exports && rm -f exports/cardmarket-price-updater-chrome.zip && cd dist-chrome && bestzip ../exports/cardmarket-price-updater-chrome.zip *",
     "package:firefox": "npm run build:firefox && mkdir -p exports && rm -f exports/cardmarket-price-updater-firefox.xpi && cd dist-firefox && bestzip ../exports/cardmarket-price-updater-firefox.xpi *",
     "clean": "rm -rf dist-chrome dist-firefox exports",
+    "check": "npm test && npm run build && npm run build:firefox",
     "test": "vitest run",
     "test:ui": "vitest --ui"
   },
